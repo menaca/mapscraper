@@ -1,0 +1,20 @@
+business_types:
+  - id: diyetisyen
+    query: "diyetisyen"
+  # İleride eklenebilir:
+  # - id: dis_hekimi
+  #   query: "diş hekimi klinik"
+  # - id: doktor
+  #   query: "doktor muayenehane"
+
+cities:
+  - ankara
+  - istanbul
+  - izmir
+  - antalya
+  - bursa
+
+limits:
+  results_per_city: 100
+  delay_min_sec: 2
+  delay_max_sec: 5
